@@ -1,0 +1,100 @@
+.main_div{
+    height: 550px;
+    width: 500px;
+    border: 50px solid black;
+    margin-left: 350px;
+    margin-top: 50px;
+}
+ .circle{
+    height: 150px;
+    width: 150px;
+border-radius: 50%;
+border: 2px solid black;
+margin-left: 200px;
+margin-top: 100px;
+position: absolute;
+ }
+ .center{
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    background-color: black;
+    margin-top: 50px;
+    position: absolute;
+    margin-left: 50px;
+}
+.w1{
+    height: 10px;
+    width: 50px;
+    background-color:black;
+    margin-top: 20px;
+    margin-left: -65px;
+    border-radius: 100px;
+    transform: rotate(150deg);
+     position: absolute;
+}
+.w2{
+     height: 10px;
+    width: 50px;
+    background-color:black;
+     margin-top: -50px;
+    margin-left: -25px;
+     border-radius: 100px;
+     transform: rotate(90deg);
+     position: absolute;
+}
+.w3{
+       height: 50px;
+    width: 10px;
+    background-color: black;
+    margin-left: 30px;
+     border-radius: 100px;
+      transform: rotate(120deg);
+      position: absolute;
+}
+#wings {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+}
+.btn{
+    position: absolute;
+    margin-top: 420px;
+    display: flex;
+    justify-content: space-evenly;
+    margin-left: 150px;
+    width: 250px;
+    color: black;
+
+}
+.s{
+    height: 10px;
+    width: 90px;
+    color: black;
+    border: 2px solid ;
+    transform: rotate(90deg);
+    margin-top: 291px;
+    position: absolute;
+    margin-left: 232px;
+      background-color: black;
+}
+.s1{
+     height: 30px;
+    width: 150px;
+    color:black;
+    background-color: black;
+    border: 2px solid ;
+    border-radius: 50%;
+     position: absolute;
+      margin-top: 340px;
+      margin-left: 200px;
+}
+
+@keyframes rotfan {
+    from{transform: rotate(0deg);}
+    to{transform: rotate(360deg);}
+}
+h2{
+    text-shadow: 1px 1px 2px;
+    color: black;
+}
